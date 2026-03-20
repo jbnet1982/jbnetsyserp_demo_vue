@@ -1,0 +1,128 @@
+/* ============================================
+   JBNetsys ERP Demo - Global Styles
+   ============================================ */
+
+/* Animación suave en hover de las tarjetas del dashboard */
+.module-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+
+    .click-area span {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* Icono decorativo de fondo (fantasma) */
+.bg-icon-decor {
+  position: absolute;
+  bottom: -15px;
+  left: -15px;
+  transform: rotate(15deg) scale(3.5);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.z-1 {
+  z-index: 1;
+  position: relative;
+}
+
+/* --- PALETA DE DEGRADADOS (Estilo Moderno) --- */
+.grad-purple { background: linear-gradient(45deg, #7450fe, #a27bfc); }
+.grad-blue   { background: linear-gradient(45deg, #20c3ff, #4784ff); }
+.grad-orange { background: linear-gradient(45deg, #ff8e61, #ff6060); }
+.grad-green  { background: linear-gradient(45deg, #2bdca6, #1ac770); }
+.grad-cyan   { background: linear-gradient(45deg, #0dcaf0, #0aa2c0); }
+.grad-info   { background: linear-gradient(45deg, #6610f2, #6f42c1); }
+.grad-red    { background: linear-gradient(45deg, #dc3545, #b02a37); }
+.grad-indigo { background: linear-gradient(45deg, #3c4b64, #212529); }
+.grad-teal   { background: linear-gradient(45deg, #20c997, #198754); }
+.grad-pink   { background: linear-gradient(45deg, #d63384, #c92170); }
+
+/* Sidebar menú lateral */
+.sidebar-menu {
+  min-height: 100vh;
+  background-color: #2c3e50;
+}
+
+/* Botones del menú lateral */
+.nav-btn-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 6px 12px;
+  color: #adb5bd;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+
+  &.active {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-weight: 600;
+  }
+}
+
+/* Acordeón lateral personalizado */
+.sidebar-accordion .accordion-button {
+  background: transparent;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 10px 12px;
+
+  &:not(.collapsed) {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    box-shadow: none;
+  }
+
+  &::after {
+    filter: invert(1);
+  }
+}
+
+.sidebar-accordion .accordion-item {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-accordion .accordion-body {
+  padding: 4px 0;
+}
+
+/* Tabla compacta */
+.table-erp th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+/* Click area */
+.click-area {
+  cursor: pointer;
+}
+
+/* Badge personalizado inline */
+.badge-status {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+}
